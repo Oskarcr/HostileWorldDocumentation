@@ -12,6 +12,7 @@ function createNativeBox() {
 }
 
 /**
+ * 
  * @param {string} id 
  * @param {HostileWorldEntityDefinition} entityDef
  * @param {HTMLDivElement} container

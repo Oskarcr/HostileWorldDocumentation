@@ -1,9 +1,16 @@
+* {
+    outline: 1px rgb(187, 0, 255) solid;
+}
+
+html, body {
+    margin: 0px;
+    padding: 0px;
+}
+
 body {
     font-family: "Minecraftia";
 
     background-color: rgb(12, 14, 11);
-    --font-title-size: 18px;
-    --font-content-size: 17px;
     --font-content-color: #d5d2d5;
 
     --outline-color: #181c18;
@@ -11,29 +18,60 @@ body {
     --brightness-color: #5a595a;
     --border-size: 4px;
     --shadow-color: #313031;
-    --spacing: 16px;
+    --base-width: min(1024px, 100%);
     --mc-drop-shadow: 
         inset var(--border-size) var(--border-size) rgba(255, 255, 255, 0.15),
         inset calc(var(--border-size) * -1) calc(var(--border-size) * -1) var(--shadow-color)
 }
 
+@media (min-width: 800px) {
+    body {
+        --font-title-size: 18px;
+        --font-content-size: 17px;   
+        --font-extra-size: 22px;
+        --box-height: 140px;
+        --box-line-height: 28px;
+        --spacing: 16px;
+        --data-title-height: 40px;
+        --font-separator-size: 44px;
+    }
+}
+
+@media (max-width: 800px) {
+    body {
+        --font-title-size: 12px;
+        --font-content-size: 11px;
+        --font-extra-size: 15px;
+        --box-height: 100px;
+        --box-line-height: 18px;
+        --spacing: 10px;
+        --data-title-height: 24px;
+        --font-separator-size: 32px;
+    }
+}
+
 #root {
-    width: 1320px;
+    width: 100dvw;
+    height: 100dvh;
+    overflow-x: auto;
     display: flex;
     flex-direction: column;
     margin-inline: auto;
-    padding: var(--spacing);
-    padding-left: calc(var(--spacing) * 2.5);
+    padding-block: var(--spacing);
+    padding-inline: calc(var(--spacing) * 2);
     gap: var(--spacing);
+    box-sizing: border-box;
 }
 
-#root > img {
-    width: 100%;
+#hostileworld-title {
+    margin: auto;
+    width: min(1240px, 100%);
 }
 
 .extra-text {
+    font-size: var(--font-title-size);
     color: white;
-    font-size: 22px;
+    font-size: var(--font-extra-size);
     margin-inline: auto;
 }
 
@@ -43,16 +81,17 @@ body {
 
 .minecraft-container {
     margin-inline: auto;
-    width: 1024px;
+    width: var(--base-width);
     background-color: var(--outline-color);
     gap: var(--border-size);
     display: flex;
     flex-direction: column;
     padding: var(--border-size);
+    box-sizing: border-box;
 }
 
 .minecraft-box, .minecraft-native-box {
-    height: 140px;
+    height: var(--box-height);
     background-color: var(--fill-color);
     box-sizing: border-box;
     box-shadow: var(--mc-drop-shadow);
@@ -60,8 +99,9 @@ body {
 }
 
 .minecraft-native-box {
+    font-size: var(--font-content-size);
     height: unset;
-    line-height: 28px;
+    line-height: var(--box-line-height);
 }
 
 .hostileworld-container {
@@ -89,22 +129,23 @@ body {
 }
 
 .hostileworld-data-title {
+    overflow-y: hidden;
     color: white;
     font-size: var(--font-title-size);
-    height: 40px;
+    min-height: var(--data-title-height);
     width: 100%;
 }
 
 .hostileworld-data-description {
     font-size: var(--font-content-size);
     color: var(--font-content-color);
-    line-height: 32px;
+    line-height: var(--box-line-height);
 }
 
 .separator {
     font-family: "Minecraften";
     color: white;
-    font-size: 44px;
+    font-size: var(--font-separator-size);
     text-align: center;
     box-sizing: border-box;
     padding: var(--spacing);
