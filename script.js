@@ -1,4 +1,4 @@
-const LANGUAGE = "spanish";
+const LANGUAGE = "english";
 
 const body = /**@type {HTMLBodyElement} */(document.querySelector("body"));
 const entitiesContainer = /**@type {HTMLDivElement} */(document.getElementById("entities-container"));
