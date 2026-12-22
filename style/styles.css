@@ -1,0 +1,132 @@
+body {
+    font-family: "Minecraftia";
+
+    background-color: rgb(12, 14, 11);
+    --font-title-size: 18px;
+    --font-content-size: 17px;
+    --font-content-color: #d5d2d5;
+
+    --outline-color: #181c18;
+    --fill-color: #4a494a;
+    --brightness-color: #5a595a;
+    --border-size: 4px;
+    --shadow-color: #313031;
+    --spacing: 16px;
+    --mc-drop-shadow: 
+        inset var(--border-size) var(--border-size) rgba(255, 255, 255, 0.15),
+        inset calc(var(--border-size) * -1) calc(var(--border-size) * -1) var(--shadow-color)
+}
+
+#root {
+    width: 1320px;
+    display: flex;
+    flex-direction: column;
+    margin-inline: auto;
+    padding: var(--spacing);
+    padding-left: calc(var(--spacing) * 2.5);
+    gap: var(--spacing);
+}
+
+#root > img {
+    width: 100%;
+}
+
+.extra-text {
+    color: white;
+    font-size: 22px;
+    margin-inline: auto;
+}
+
+#addon-rules {
+    color: var(--font-content-color);
+}
+
+.minecraft-container {
+    margin-inline: auto;
+    width: 1024px;
+    background-color: var(--outline-color);
+    gap: var(--border-size);
+    display: flex;
+    flex-direction: column;
+    padding: var(--border-size);
+}
+
+.minecraft-box, .minecraft-native-box {
+    height: 140px;
+    background-color: var(--fill-color);
+    box-sizing: border-box;
+    box-shadow: var(--mc-drop-shadow);
+    padding: var(--spacing);
+}
+
+.minecraft-native-box {
+    height: unset;
+    line-height: 28px;
+}
+
+.hostileworld-container {
+    letter-spacing: 1px;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.hostileworld-entity-icon {
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: var(--outline-color);
+    border: var(--border-size) var(--outline-color) solid;
+    box-sizing: border-box;
+    object-fit: cover;
+}
+
+.hostileworld-data-container {
+    flex: 1;
+    margin-left: var(--spacing);
+    display: flex;
+    flex-direction: column;
+}
+
+.hostileworld-data-title {
+    color: white;
+    font-size: var(--font-title-size);
+    height: 40px;
+    width: 100%;
+}
+
+.hostileworld-data-description {
+    font-size: var(--font-content-size);
+    color: var(--font-content-color);
+    line-height: 32px;
+}
+
+.separator {
+    font-family: "Minecraften";
+    color: white;
+    font-size: 44px;
+    text-align: center;
+    box-sizing: border-box;
+    padding: var(--spacing);
+}
+
+@font-face {
+    font-family: "Minecraftia";
+    src: url("./minecraftia_font.ttf");
+}
+
+@font-face {
+    font-family: "Minecraften";
+    src: url("./minecraften_font.ttf");
+}
+
+@page {
+    margin: 0;
+}
+
+@media print {
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}

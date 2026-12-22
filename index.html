@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Hostile World</title>
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+<body>
+    <template id="box-template">
+        <div class="minecraft-box">
+            <div class="hostileworld-container">
+                <img class="hostileworld-entity-icon" src="./entity_faces/wolf.png">
+                <div class="hostileworld-data-container">
+                    <div class="hostileworld-data-title">Titulo</div>
+                    <div class="hostileworld-data-description">Descripcion</div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <div id="root">  
+        <img src="./title.png">
+        
+        <div class="extra-text" data-single="owner"></div> 
+        <div class="extra-text" data-version></div> 
+
+        <div class="separator" data-single="rules"></div>
+        <div id="addon-rules" class="minecraft-container"></div>
+        
+        <div class="separator" data-single="entities"></div>
+        <div id="entities-container" class="minecraft-container"></div>
+        
+        <div class="separator" data-single="excluded"></div>
+        <div id="excluded-container" class="minecraft-container"></div>
+
+        <div class="extra-text" data-single="thanks"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

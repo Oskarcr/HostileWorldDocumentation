@@ -1,0 +1,537 @@
+{
+    "version": "v1.6",
+    "single": {
+        "rules": {
+            "spanish": "REGLAS",
+            "english": "RULES"
+        },
+        "excluded": {
+            "spanish": "CRIATURAS EXCLUIDAS",
+            "english": "EXCLUDED ENTITIES"
+        },
+        "entities": {
+            "spanish": "CRIATURAS",
+            "english": "ENTITIES"
+        },
+        "owner": {
+            "spanish": "Addon de Minecraft creado por Ame Dev",
+            "english": "Minecraft addon by Ame Dev"
+        },
+        "thanks": {
+            "spanish": "¡Gracias por jugar el Addon! :D",
+            "english": "Thanks for playing the Addon! :D"
+        }
+    },
+    "rules": {
+        "spanish": [
+            "Las mascotas y antecesores no atacarán en ningún estado",
+            "Los animales domesticables son hostiles en su estado salvaje, pero se vuelven mansos o aliados al domesticarlos",
+            "Las criaturas generadas por el jugador no deben ser hostiles, exceptuando aquellas invocadas mediante huevos",
+            "Algunas entidades están diseñadas para ser evitadas, esto para no promover el maltrato de las especies que representan"
+        ],
+        "english": [
+            "Pets and their ancestors will not be attacked in any state",
+            "Tameable animals are hostile in their wild state, but become docile or allied when tamed",
+            "Creatures spawned by players should not be hostile, except those summoned using spawn eggs",
+            "Some entities are designed to be avoided, in order to discourage mistreatment of the species they represent"
+        ]
+    },
+    "modified": {
+        "camel": {
+            "entities": {
+                "spanish": [
+                    "Camello",
+                    "Camello zombi"
+                ],
+                "english": [
+                    "Camel",
+                    "Camel husk"
+                ]
+            },
+            "description": {
+                "spanish": "Tienen un daño alto, pero son algo lentos. Sin embargo, te persiguen en un rango amplio",
+                "english": "They deal high damage but are somewhat slow. However, they chase you over a wide range"
+            }
+        },
+        "chicken": {
+            "entities": {
+                "spanish": [
+                    "Gallina"
+                ],
+                "english": [
+                    "Chicken"
+                ]
+            },
+            "description": {
+                "spanish": "No les afecta la caída, son pequeñas y algo veloces, pero si las golpeas, se asustan brevemente",
+                "english": "Fall damage does not affect them. They are small and somewhat fast, but if you hit them, they become frightened briefly"
+            }
+        },
+        "cow": {
+            "entities": {
+                "spanish": [
+                    "Vaca",
+                    "Champivaca"
+                ],
+                "english": [
+                    "Cow",
+                    "Mooshroom"
+                ]
+            },
+            "description": {
+                "spanish": "Hacen un daño decente y, además, empujan más de lo normal",
+                "english": "They deal decent damage and also have stronger knockback than usual"
+            }
+        },
+        "dolphin": {
+            "entities": {
+                "spanish": [
+                    "Delfín"
+                ],
+                "english": [
+                    "Dolphin"
+                ]
+            },
+            "description": {
+                "spanish": "Extremadamente veloz y persistente en el océano",
+                "english": "Extremely fast and persistent in the ocean"
+            }
+        },
+        "horse": {
+            "entities": {
+                "spanish": [
+                    "Burro",
+                    "Caballo",
+                    "Mula",
+                    "Caballo zombi"
+                ],
+                "english": [
+                    "Donkey",
+                    "Horse",
+                    "Mule",
+                    "Zombie Horse"
+                ]
+            },
+            "description": {
+                "spanish": "Son realmente letales y veloces, pero los puedes domar subiéndose a ellos y se volverán mansos",
+                "english": "They are truly lethal and fast, but you can tame them by mounting them, and they will become docile"
+            }
+        },
+        "skeleton_horse": {
+            "entities": {
+                "spanish": [
+                    "Caballo esqueleto"
+                ],
+                "english": [
+                    "Skeleton horse"
+                ]
+            },
+            "description": {
+                "spanish": "Son lo mismo que el caballo, pero es indomable, aunque sí se puede montar",
+                "english": "It is just like the horse, but it cannot be tamed, although it can still be ridden"
+            }
+        },
+        "enderman": {
+            "entities": {
+                "spanish": [
+                    "Enderman"
+                ],
+                "english": [
+                    "Enderman"
+                ]
+            },
+            "description": {
+                "spanish": "Es la entidad más peligrosa por sus atributos originales, pero no te detecta a través de las paredes",
+                "english": "It is the most dangerous entity due to its original attributes, but it cannot detect you through walls"
+            }
+        },
+        "cod": {
+            "entities": {
+                "spanish": [
+                    "Pez",
+                    "Renacuajo",
+                    "Pez globo",
+                    "Pez tropical"
+                ],
+                "english": [
+                    "Fish",
+                    "Tadpole",
+                    "Pufferfish",
+                    "Tropical Fish"
+                ]
+            },
+            "description": {
+                "spanish": "Hacen poco daño, pero son pequeños y muy numerosos, lo que hace casi imposible sobrevivir en un océano",
+                "english": "They deal little damage, but they are small and very numerous, making it almost impossible to survive in an ocean"
+            }
+        },
+        "salmon": {
+            "entities": {
+                "spanish": [
+                    "Salmón"
+                ],
+                "english": [
+                    "Salmon"
+                ]
+            },
+            "description": {
+                "spanish": "Son muy rápidos y agresivos. Atacan en grupo y no huyen aunque los golpees",
+                "english": "They are very fast and aggressive. They attack in groups and won't flee even when attacked"
+            }
+        },
+        "fox": {
+            "entities": {
+                "spanish": [
+                    "Zorro"
+                ],
+                "english": [
+                    "Fox"
+                ]
+            },
+            "description": {
+                "spanish": "No es muy peligroso, pero puede sorprenderte. Puedes aparearlos y tener a un zorro aliado que te protegerá y no atacará a otros jugadores",
+                "english": "It is not very dangerous, but it can catch you by surprise. You can breed them and get an allied fox that will protect you"
+            }
+        },
+        "frog": {
+            "entities": {
+                "spanish": [
+                    "Rana"
+                ],
+                "english": [
+                    "Frog"
+                ]
+            },
+            "description": {
+                "spanish": "¡Rrribit, rrribit!",
+                "english": "Ribbit, ribbit!"
+            }
+        },
+        "squid": {
+            "entities": {
+                "spanish": [
+                    "Calamar",
+                    "Calamar brillante"
+                ],
+                "english": [
+                    "Squid",
+                    "Glow Squid"
+                ]
+            },
+            "description": {
+                "spanish": "Son extremadamente lentos y no representan una gran amenaza",
+                "english": "They are extremely slow and do not pose much of a threat"
+            }
+        },
+        "sheep": {
+            "entities": {
+                "spanish": [
+                    "Cabra",
+                    "Oveja"
+                ],
+                "english": [
+                    "Goat",
+                    "Sheep"
+                ]
+            },
+            "description": {
+                "spanish": "Están equilibradas en varios aspectos, pero son un poco más veloces que otras entidades",
+                "english": "They are balanced in several aspects, but are slightly faster than other entities"
+            }
+        },
+        "iron_golem": {
+            "entities": {
+                "spanish": [
+                    "Golem de hierro"
+                ],
+                "english": [
+                    "Iron Golem"
+                ]
+            },
+            "description": {
+                "spanish": "Son muy peligrosos cuando se generan naturalmente en las aldeas, pero si los genera algún jugador, no dañarán a los jugadores",
+                "english": "They are very dangerous when naturally spawned in villages, but if spawned by a player, they will not harm players"
+            }
+        },
+        "llama": {
+            "entities": {
+                "spanish": [
+                    "Llama",
+                    "Llama de comerciante"
+                ],
+                "english": [
+                    "Llama",
+                    "Trader llama"
+                ]
+            },
+            "description": {
+                "spanish": "Atacan a distancia y no son una gran amenaza, pero son algo molestas",
+                "english": "They attack from a distance and are not much of a threat, but they are somewhat annoying"
+            }
+        },
+        "nautilus": {
+            "entities": {
+                "spanish": [
+                    "Nautilus"
+                ],
+                "english": [
+                    "Nautilus"
+                ]
+            },
+            "description": {
+                "spanish": "Atacan, pero no son veloces ni amenazantes y los puedes domar para que dejen de atacar a los jugadores",
+                "english": "They attack, but they are neither fast nor threatening, and you can tame them to make them stop attacking players"
+            }
+        },
+        "zombie_nautilus": {
+            "entities": {
+                "spanish": [
+                    "Nautilus zombi"
+                ],
+                "english": [
+                    "Zombie nautilus"
+                ]
+            },
+            "description": {
+                "spanish": "Son iguales al nautilus, pero te dan el efecto \"Hambre\"",
+                "english": "They are just like the nautilus, but they give you the \"Hunger\" effect"
+            }
+        },
+        "ocelot": {
+            "entities": {
+                "spanish": [
+                    "Ocelote"
+                ],
+                "english": [
+                    "Ocelot"
+                ]
+            },
+            "description": {
+                "spanish": "Son muy veloces y tienen un daño alto, pero necesitas estar muy cerca de ellos",
+                "english": "They are very fast and deal high damage, but you need to be very close to them"
+            }
+        },
+        "panda": {
+            "entities": {
+                "spanish": [
+                    "Panda"
+                ],
+                "english": [
+                    "Panda"
+                ]
+            },
+            "description": {
+                "spanish": "Hacen daño considerable, pero no son muy rápidos. Aun así, evitarlos será lo mejor",
+                "english": "They deal considerable damage, but they are not very fast. Even so, avoiding them is the best option"
+            }
+        },
+        "parrot": {
+            "entities": {
+                "spanish": [
+                    "Loro"
+                ],
+                "english": [
+                    "Parrot"
+                ]
+            },
+            "description": {
+                "spanish": "En la jungla brillan por su capacidad voladora. En un pilar te pueden tumbar y dejar expuesto; eso sí, tienen poca salud y no hacen tanto daño",
+                "english": "In the jungle, they stand out for their flying ability. They can knock you off a pillar and leave you exposed. However, they have low health and do not deal much damage"
+            }
+        },
+        "pig": {
+            "entities": {
+                "spanish": [
+                    "Cerdo"
+                ],
+                "english": [
+                    "Pig"
+                ]
+            },
+            "description": {
+                "spanish": "Son algo lentos, pero su persistencia es muy alta",
+                "english": "They are somewhat slow, but their persistence is very high"
+            }
+        },
+        "piglin": {
+            "entities": {
+                "spanish": [
+                    "Piglin",
+                    "Piglin zombi"
+                ],
+                "english": [
+                    "Piglin",
+                    "Zombie piglin"
+                ]
+            },
+            "description": {
+                "spanish": "Son hostiles y tienen los atributos originales",
+                "english": "They are hostile and have their original attributes"
+            }
+        },
+        "polar_bear": {
+            "entities": {
+                "spanish": [
+                    "Oso polar"
+                ],
+                "english": [
+                    "Polar bear"
+                ]
+            },
+            "description": {
+                "spanish": "Tienen los atributos originales, pero para enojarse necesitas estar muy cerca. Eso sí, su persistencia para quererte golpear es la más alta",
+                "english": "They have their original attributes, but you need to be very close to anger them. However, their persistence in trying to hit you is the highest"
+            }
+        },
+        "rabbit": {
+            "entities": {
+                "spanish": [
+                    "Conejo"
+                ],
+                "english": [
+                    "Rabbit"
+                ]
+            },
+            "description": {
+                "spanish": "Son pequeños y saltan mucho. Muchas veces aparece más de uno y te distraen, pero si los golpeas se asustarán brevemente",
+                "english": "They are small and jump a lot. Often, more than one appears and distracts you, but if you hit them, they will become frightened briefly"
+            }
+        },
+        "sniffer": {
+            "entities": {
+                "spanish": [
+                    "Sniffer"
+                ],
+                "english": [
+                    "Sniffer"
+                ]
+            },
+            "description": {
+                "spanish": "Detecta a una distancia muy corta y persigue a una muy larga",
+                "english": "It detects targets at a very short distance and pursues them over a very long distance"
+            }
+        },
+        "strider": {
+            "entities": {
+                "spanish": [
+                    "Strider"
+                ],
+                "english": [
+                    "Strider"
+                ]
+            },
+            "description": {
+                "spanish": "Son muy abundantes y veloces en los lagos de lava del Nether, pero fuera de ahí no molestarán mucho",
+                "english": "They are very abundant and fast in the Nether's lava lakes, but outside of there, they will not bother you much"
+            }
+        },
+        "turtle": {
+            "entities": {
+                "spanish": [
+                    "Tortuga"
+                ],
+                "english": [
+                    "Turtle"
+                ]
+            },
+            "description": {
+                "spanish": "Son muuuuuuy lentas y muchas veces no hace falta enfrentarlas",
+                "english": "They are veeeeeery slow, and most of the time, there is no need to fight them"
+            }
+        },
+        "villager": {
+            "entities": {
+                "spanish": [
+                    "Aldeano",
+                    "Comerciante"
+                ],
+                "english": [
+                    "Villager",
+                    "Wandering trader"
+                ]
+            },
+            "description": {
+                "spanish": "Son muy rápidos y tienen mucho daño. A diferencia de los caballos, ni comprándoles los podrás calmar",
+                "english": "They are very fast and deal a lot of damage. Unlike horses, you cannot calm them down even by buying from them"
+            }
+        },
+        "allay": {
+            "entities": {
+                "spanish": [
+                    "Allay"
+                ],
+                "english": [
+                    "Allay"
+                ]
+            },
+            "description": {
+                "spanish": "Tiene un daño bajo, pero da el efecto de levitación durante un tiempo",
+                "english": "They deal low damage but inflict the Levitation effect for a while"
+            }
+        },
+        "sulfur_cube": {
+            "entities": {
+                "spanish": [
+                    "Slime de azufre"
+                ],
+                "english": [
+                    "Sulfur cube"
+                ]
+            },
+            "description": {
+                "spanish": "Tiene un daño decente, pero cuando uno mediano ataca, genera un slime de azufre pequeño. Sin embargo, dándoles un bloque, no atacarán",
+                "english": "They deal moderate damage, but when a medium one attacks, it generates a small cube. However, giving them a block will prevent them from attacking"
+            }
+        },
+        "bee": {
+            "entities": {
+                "spanish": [
+                    "Abeja"
+                ],
+                "english": [
+                    "Bee"
+                ]
+            },
+            "description": {
+                "spanish": "Envenenan y mueren cuando te atacan, pero tienen un rango de detección y persecución muy pequeño",
+                "english": "They poison you and die when they attack, but have a very small detection and pursuit range"
+            }
+        }
+    },
+    "excluded": {
+        "cat": {
+            "entities": {
+                "spanish": [
+                    "Perro",
+                    "Lobo",
+                    "Gato"
+                ],
+                "english": [
+                    "Dog",
+                    "Wolve",
+                    "Cat"
+                ]
+            },
+            "description": {
+                "spanish": "Son mascotas, por lo que romperían la primera regla",
+                "english": "They are pets, so they would break the first rule"
+            }
+        },
+        "copper_golem": {
+            "entities": {
+                "spanish": [
+                    "Golem de cobre",
+                    "Golem de nieve"
+                ],
+                "english": [
+                    "Copper golem",
+                    "Snow golem"
+                ]
+            },
+            "description": {
+                "spanish": "Son invocados por los jugadores y no aparecen naturalmente, por lo que romperían la tercera regla",
+                "english": "They are summoned by players and do not spawn naturally, so they would break the third rule"
+            }
+        }
+    }
+}
