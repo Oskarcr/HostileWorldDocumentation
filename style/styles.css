@@ -12,7 +12,6 @@ body {
     --outline-color: #181c18;
     --fill-color: #4a494a;
     --brightness-color: #5a595a;
-    --border-size: 4px;
     --shadow-color: #313031;
     --base-width: min(1024px, 100%);
     --mc-drop-shadow: 
@@ -21,11 +20,13 @@ body {
 }
 
 @media (min-width: 800px) {
-    body {
+    body { 
+        --border-size: 4px;
         --font-title-size: 18px;
         --font-content-size: 17px;   
         --font-extra-size: 22px;
         --box-height: 140px;
+        --icon-height: 110px;
         --box-line-height: 28px;
         --spacing: 16px;
         --data-title-height: 40px;
@@ -35,11 +36,13 @@ body {
 
 @media (max-width: 800px) {
     body {
-        --font-title-size: 12px;
-        --font-content-size: 11px;
-        --font-extra-size: 15px;
+        --border-size: 3px;
+        --font-title-size: 13px;
+        --font-content-size: 12px;
+        --font-extra-size: 16px;
         --box-height: 100px;
-        --box-line-height: 18px;
+        --icon-height: 70px;
+        --box-line-height: 22px;
         --spacing: 10px;
         --data-title-height: 24px;
         --font-separator-size: 32px;
@@ -54,7 +57,7 @@ body {
     flex-direction: column;
     margin-inline: auto;
     padding-block: var(--spacing);
-    padding-inline: calc(var(--spacing) * 2);
+    padding-inline: calc(var(--spacing) * 1.5);
     gap: var(--spacing);
     box-sizing: border-box;
 }
@@ -87,7 +90,7 @@ body {
 }
 
 .minecraft-box, .minecraft-native-box {
-    height: var(--box-height);
+    /*height: var(--box-height);*/
     background-color: var(--fill-color);
     box-sizing: border-box;
     box-shadow: var(--mc-drop-shadow);
@@ -109,7 +112,7 @@ body {
 }
 
 .hostileworld-entity-icon {
-    height: 100%;
+    height: var(--icon-height);
     aspect-ratio: 1 / 1;
     background-color: var(--outline-color);
     border: var(--border-size) var(--outline-color) solid;
