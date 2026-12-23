@@ -37,6 +37,26 @@
         ]
     },
     "modified": {
+        "axolotl": {
+            "entities": {
+                "spanish": ["Ajolote"],
+                "english": ["Axolotl"]
+            },
+            "description": {
+                "english": "Can swim, walk on the surface, and has a weak field of vision",
+                "spanish": "Puede nadar, caminar en la superficie y su rango de visión es débil"
+            }
+        },
+        "bat": {
+            "entities": {
+                "spanish": ["Murciélago"],
+                "english": ["Bat"]
+            },
+            "description": {
+                "spanish": "Criaturas voladoras con poca salud que te dan el efecto Wither durante un tiempo",
+                "english": "Flying creatures with low health that give you the Wither effect for a while"
+            }
+        },
         "camel": {
             "entities": {
                 "spanish": [
