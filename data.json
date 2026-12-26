@@ -1,5 +1,5 @@
 {
-    "version": "v1.6",
+    "version": "v1.7",
     "single": {
         "rules": {
             "spanish": "REGLAS",
@@ -37,6 +37,26 @@
         ]
     },
     "modified": {
+        "warden": {
+            "entities": {
+                "spanish": ["Warden"],
+                "english": ["Warden"]
+            },
+            "description": {
+                "spanish": "Te persigue a gran distancia desde que emerge, pero puede distraerse con otras entidades",
+                "english": "Chases you from a great distance as soon as it emerges, but can be distracted by other entities"
+            }
+        },
+        "spider": {
+            "entities": {
+                "spanish": ["Araña", "Araña de cueva"],
+                "english": ["Spider", "Cave Spider"]
+            },
+            "description": {
+                "spanish": "Atacan incluso cuando hay luz e infligen su daño normal",
+                "english": "They attack even in daylight and deal their normal damage"
+            }
+        },
         "axolotl": {
             "entities": {
                 "spanish": ["Ajolote"],
